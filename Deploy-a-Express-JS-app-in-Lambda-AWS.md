@@ -79,3 +79,20 @@ node index.js
 zip -r lambda.zip node_modules index.js package.json
 ```
 * you can use this command to create the zip file or you can download this file -> [lambda.zip](https://github.com/JanithDisanayake/Web-API/raw/dev/lambda.zip)
+
+2. Create a Lambda function
+
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/06202c3b-7f1d-42b5-b4e2-757d42e0bcd9)
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/7f0a4aa2-e8e4-45a7-81dc-922d736811ee)
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/1aff7c28-3137-49e7-8c14-82e3c75a407e)
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/5f907984-025c-4086-afe0-e3631b039dc1)
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/13ed9194-cece-4f5d-8e7c-456b86ad0fb2)
+
+2. Set Environement Variable
+
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/a9f3ad42-f9ee-4a5c-903c-30c37c0b65dd)
+
+3. Now your App is ready
+
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/9163b191-0bc3-40cd-b88d-fa991e1fbfeb)
+* You can click **Function URL** and check the applications is working 
