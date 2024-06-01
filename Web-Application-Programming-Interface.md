@@ -1,6 +1,4 @@
 <div align="center">
-<h1> Web Application Programming Interface </h1>
-<br>
 </div>
 <div align="center">
 
