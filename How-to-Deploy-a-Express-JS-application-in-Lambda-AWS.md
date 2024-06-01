@@ -1,1 +1,0 @@
-# How to Deploy a Express JS application in Lambda AWS
