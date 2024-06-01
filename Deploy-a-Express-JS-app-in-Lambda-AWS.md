@@ -17,7 +17,7 @@
  
 Lambda is a AWS service that provides the **`server-less`** application that is easy to run application without maintaining server. It is not expensive and always free under **`1000 000`** requests. There is no need to use any other service in lambda you just can deploy with **`Function URL`**. In this demonstration I will provide the exact steps that you need to follow in order to deploy this application.
 
-# Steps
+# Steps 📚
 
 ## Create a Node JS server 
 
@@ -73,7 +73,7 @@ if(process.env.ENVIRONMENT === "lambda") {
 node index.js
 ```
 
-## Deploy on AWS
+## Deploy on AWS 🚀
 1. Create the .zip file 
 ```bash
 zip -r lambda.zip node_modules index.js package.json
@@ -96,3 +96,8 @@ zip -r lambda.zip node_modules index.js package.json
 
 ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/9163b191-0bc3-40cd-b88d-fa991e1fbfeb)
 * You can click **Function URL** and check the applications is working 
+
+## ❗❗ Considerations ❗❗
+* This lambda is open to public bu Using Public URL
+* It might lead to a DDOS attach by someone else 
+* If you want you can manage lambda by using `AWS API Gateway`
