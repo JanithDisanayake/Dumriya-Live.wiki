@@ -2,3 +2,65 @@
  
 Lambda is a AWS service that provides the **`server-less`** application that is easy to run application without maintaining server. It is not expensive and always free under **`1000 000`** requests. There is no need to use any other service in lambda you just can deploy with **`Function URL`**. In this demonstration I will provide the exact steps that you need to follow in order to deploy this application.
 
+# Steps
+
+## Create a Node JS server 
+
+1. Create Directory for application
+```bash
+mkdir lambda-express
+cd lambda-express
+```
+
+2. Initialization
+```bash
+npm init
+```
+
+3. Install Express
+```bash
+npm install express
+```
+
+## 2. Implementing application
+* This is a simple 'Hello World' application here is the code 
+1. Creating the file
+```bash
+touch index.js
+```
+
+2. Code of the application
+```javascript
+const express = require('express')
+const serverless = require('serverless-http')
+const app = express()
+const port = 3003
+
+app.use(express.json());
+
+app.get('/', (req, res) => {
+	res.send('Hello World!');
+});
+
+
+
+if(process.env.ENVIRONMENT === "lambda") {
+	module.exports.handler = serverless(app);
+} else {
+	app.listen(port, () => {
+		console.log(`Example app listening on port ${port}`)
+	});
+}
+```
+
+3. Test it is running on port 3003
+```bash
+node index.js
+```
+
+## Deploy on AWS
+1. Create the .zip file 
+```bash
+zip -r express-lambda.zip .
+```
+* you can use this command to create the zip file or you can download this file -> [lambda.zip](https://github.com/JanithDisanayake/Web-API/raw/dev/lambda.zip)
