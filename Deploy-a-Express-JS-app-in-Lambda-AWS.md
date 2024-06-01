@@ -76,6 +76,6 @@ node index.js
 ## Deploy on AWS
 1. Create the .zip file 
 ```bash
-zip -r express-lambda.zip .
+zip -r lambda.zip node_modules index.js package.json
 ```
 * you can use this command to create the zip file or you can download this file -> [lambda.zip](https://github.com/JanithDisanayake/Web-API/raw/dev/lambda.zip)
