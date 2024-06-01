@@ -22,7 +22,7 @@ npm init
 npm install express
 ```
 
-## 2. Implementing application
+## Implementing application
 * This is a simple 'Hello World' application here is the code 
 1. Creating the file
 ```bash
