@@ -97,7 +97,7 @@ zip -r lambda.zip node_modules index.js package.json
 ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/9163b191-0bc3-40cd-b88d-fa991e1fbfeb)
 * You can click **Function URL** and check the applications is working 
 
-## ❗❗ Considerations ❗❗
+## Considerations ❗❗
 * This lambda is open to public bu Using Public URL
 * It might lead to a DDOS attach by someone else 
 * If you want you can manage lambda by using `AWS API Gateway`
