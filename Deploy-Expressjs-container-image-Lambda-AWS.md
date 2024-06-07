@@ -11,8 +11,19 @@
 <br>
 </div>
 
-### Introdction
+# Introdction
 
-### 📚 Steps
+If you want to build a application but you don't want to buy and maintain server the best option is `Lambda`. You still can use `.zip` file to create a **Expressjs Lambda** but that is not a best practice to do as a developer. In this scenario you can use `Container Image` to create a server.
 
-### Step 1
+## Resources
+
+* [**`Base Image`**](https://hub.docker.com/r/amazon/aws-lambda-nodejs)
+* [**`Documentation`**](https://docs.aws.amazon.com/lambda/latest/dg/nodejs-image.html#nodejs-image-clients)
+
+# 📚 Steps
+
+### Create a simple express application
+
+### Create a docker image
+
+### Deploy on aws
