@@ -20,7 +20,7 @@ If you want to build a application but you don't want to buy and maintain server
 * [**`Base Image`**](https://hub.docker.com/r/amazon/aws-lambda-nodejs)
 * [**`Documentation`**](https://docs.aws.amazon.com/lambda/latest/dg/nodejs-image.html#nodejs-image-clients)
 
-# 📚 Steps
+# Steps 📚
 
 ## Create Express app
 
@@ -160,7 +160,7 @@ docker push 144901196852.dkr.ecr.us-east-1.amazonaws.com/lambda-express:latest
 ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/51f7bade-599a-46f4-b11e-30edc8b9140d)
 
 
-## Deploy Image on Lambda
+## Deploy Image on Lambda 🚀
 
 1. Create a Lambda function
 
@@ -193,7 +193,7 @@ docker push 144901196852.dkr.ecr.us-east-1.amazonaws.com/lambda-express:latest
 
 <div align="center">
 <br><br>
-<h1> Congratulations 🎉 Just now you deployed you app </h1>
+<h1> Congratulations 🎉 Just now you deployed your app </h1>
 <p> click your <b>Function URL<b> and enjoy </p>
 <p> happy coding ! </p>
 </div>
