@@ -191,3 +191,9 @@ docker push 144901196852.dkr.ecr.us-east-1.amazonaws.com/lambda-express:latest
 
 ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/77f2f0eb-a056-458f-84bd-9364c4a11657)
 
+<div align="center">
+<br><br><br><br>
+<h1> Congratulations 🎉 Just now you deployed you app </h1>
+<p> click your <b>Function URL<b> and enjoy </p>
+<p> happy coding ! </p
+</div>
