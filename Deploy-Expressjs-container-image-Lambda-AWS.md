@@ -162,3 +162,24 @@ docker push 144901196852.dkr.ecr.us-east-1.amazonaws.com/lambda-express:latest
 
 ## Deploy Image on Lambda
 
+1. Create a Lambda function
+
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/b42bc89d-eee3-4a14-9105-47e0df517013)
+
+2. Select option as Container Image
+
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/41f03288-5a9a-4b4b-995c-b395e2bfcbaa)
+
+3. Function Name
+
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/ceb81073-ccfe-4e42-b4c4-cf6b47d8ebb4)
+
+4. Container Image URI
+* Click Browse images 
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/99f0bd04-1636-4b75-b0ec-e8e4123ee39f)
+
+* Select your private repository and Image that you created
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/7bb28b2d-a12a-404c-ae43-a0daa5ed056c)
+
+5. Keep other settings as default and create the function
+
