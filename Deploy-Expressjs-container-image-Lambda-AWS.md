@@ -123,7 +123,42 @@ npm install
 3. Build the Image
 * make sure you are in the same directory that `Dockerfile` file is located
 ```bash
-docker build -t web-api:latest . 
+docker build -t lambda-express:latest . 
+```
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/0537f03a-631e-44b5-aaad-93d5a7661a99)
+
+
+## Upload Image to ECR
+1. Create a **ECR**
+* ECR is Elastic Container Registory in AWS
+* go to ECR and create a private repository
+
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/962c5679-64a4-44df-b024-97109b2e2740)
+
+2. Upload the Image that you build locally
+* go inside of the repository
+* click _View push commands_
+ 
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/bf09f8e0-cd79-421c-8b1c-76642f08fe75)
+
+3. Login first
+```bash
+aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 144901196852.dkr.ecr.us-east-1.amazonaws.com
+```
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/893375a2-a9ed-43fe-bfb9-d2241262ad4f)
+
+4. Tag the image
+* you build the image previously no need to build it again if you use another name that different from this repostiry
+```bash
+docker tag lambda-express:latest 144901196852.dkr.ecr.us-east-1.amazonaws.com/lambda-express:latest
 ```
 
-## Deploy on AWS
+5. Push the image into ECR
+```bash
+docker push 144901196852.dkr.ecr.us-east-1.amazonaws.com/lambda-express:latest
+```
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/51f7bade-599a-46f4-b11e-30edc8b9140d)
+
+
+## Deploy Image on Lambda
+
