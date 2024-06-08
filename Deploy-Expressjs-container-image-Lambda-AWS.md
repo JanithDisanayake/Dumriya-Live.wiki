@@ -183,3 +183,11 @@ docker push 144901196852.dkr.ecr.us-east-1.amazonaws.com/lambda-express:latest
 
 5. Keep other settings as default and create the function
 
+6. Goto configurations and create a `Function URL`
+
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/da4c3517-1e55-4502-b090-1329152815be)
+
+7. Make sure to select the `Auth type` as `NONE`
+
+![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/77f2f0eb-a056-458f-84bd-9364c4a11657)
+
