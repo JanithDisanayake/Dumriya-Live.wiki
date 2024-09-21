@@ -9,3 +9,20 @@
 * Based on MVC architecture with serverless framework
 * Used MongoDB online server as the database.
 
+# Services & Tools
+
+## AWS
+* Lambda 
+* S3
+* API Gateway
+* CloudFornt
+* ECR
+
+## External
+* Atlas Mongo DB
+* Swagger UI
+
+## Internal
+* Github Actions
+
+
