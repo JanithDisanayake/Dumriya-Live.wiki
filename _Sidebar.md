@@ -2,7 +2,7 @@
 
 ## Home
 - [Introduction](Home)
-- [Installation](Installation)
+- [Services & Tools](Home#services--tools)
 
 ## Backend
 - [API Reference](API-Reference)
