@@ -1,6 +1,6 @@
 # Project Wiki
 
-## Introduction
+## Home
 - [Introduction](Home)
 - [Installation](Installation)
 
