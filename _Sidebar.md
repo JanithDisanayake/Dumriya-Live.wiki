@@ -4,14 +4,8 @@
 - [Introduction](Home)
 - [Services & Tools](Home#services--tools)
 
-## Backend
-- [API Reference](API-Reference)
-- [Configuration](Configuration)
+## [Backend](Backend)
 
-## Frontend
-- [Basic Usage](Basic-Usage)
-- [Advanced Features](Advanced-Features)
+## [Frontend](Frontend)
 
 ## CICD Pipeline
-- [Common Issues](Common-Issues)
-- [FAQ](FAQ)
