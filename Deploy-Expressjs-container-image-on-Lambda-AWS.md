@@ -1,16 +1,3 @@
-<div align="center">
-<img src="https://cdn.worldvectorlogo.com/logos/docker-3.svg" width='300' height='100'/>
-<br><br>
-<img src="https://avatars.githubusercontent.com/u/5658226?s=200&v=4" width='100'/> 
-&emsp;&emsp;&emsp;&emsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Amazon_Lambda_architecture_logo.svg" width='100'/>
-<br>
-<img src="https://nodejs.org/static/logos/nodejsStackedLight.svg" width='50'/>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" width='50'/>
-<br>
-</div>
-
 # Introdction
 
 If you want to build a application but you don't want to buy and maintain server the best option is `Lambda`. You still can use `.zip` file to create a **Expressjs Lambda** but that is not a best practice to do as a developer. In this scenario you can use `Container Image` to create a server.
@@ -125,7 +112,7 @@ npm install
 ```bash
 docker build -t lambda-express:latest . 
 ```
-![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/0537f03a-631e-44b5-aaad-93d5a7661a99)
+    ![image](https://github.com/user-attachments/assets/a10628b8-c271-44f9-9a42-691d8a15bd37)
 
 
 ## Upload Image to ECR
@@ -133,19 +120,20 @@ docker build -t lambda-express:latest .
 * ECR is Elastic Container Registory in AWS
 * go to ECR and create a private repository
 
-![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/962c5679-64a4-44df-b024-97109b2e2740)
+    ![image](https://github.com/user-attachments/assets/93c7a173-1415-4ada-81b1-772c3d1b51e8)
 
 2. Upload the Image that you build locally
 * go inside of the repository
 * click _View push commands_
  
-![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/bf09f8e0-cd79-421c-8b1c-76642f08fe75)
+    ![image](https://github.com/user-attachments/assets/0a2ad19b-ef1d-4b29-978e-27ab6911af6a)
 
 3. Login first
 ```bash
 aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 144901196852.dkr.ecr.us-east-1.amazonaws.com
 ```
-![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/893375a2-a9ed-43fe-bfb9-d2241262ad4f)
+
+    ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/893375a2-a9ed-43fe-bfb9-d2241262ad4f)
 
 4. Tag the image
 * you build the image previously no need to build it again if you use another name that different from this repostiry
@@ -157,22 +145,22 @@ docker tag lambda-express:latest 144901196852.dkr.ecr.us-east-1.amazonaws.com/la
 ```bash
 docker push 144901196852.dkr.ecr.us-east-1.amazonaws.com/lambda-express:latest
 ```
-![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/51f7bade-599a-46f4-b11e-30edc8b9140d)
+    ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/51f7bade-599a-46f4-b11e-30edc8b9140d)
 
 
 ## Deploy Image on Lambda 🚀
 
 1. Create a Lambda function
 
-![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/b42bc89d-eee3-4a14-9105-47e0df517013)
+    ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/b42bc89d-eee3-4a14-9105-47e0df517013)
 
 2. Select option as Container Image
 
-![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/41f03288-5a9a-4b4b-995c-b395e2bfcbaa)
+    ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/41f03288-5a9a-4b4b-995c-b395e2bfcbaa)
 
 3. Function Name
 
-![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/ceb81073-ccfe-4e42-b4c4-cf6b47d8ebb4)
+    ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/ceb81073-ccfe-4e42-b4c4-cf6b47d8ebb4)
 
 4. Container Image URI
 * Click Browse images 
@@ -185,11 +173,11 @@ docker push 144901196852.dkr.ecr.us-east-1.amazonaws.com/lambda-express:latest
 
 6. Goto configurations and create a `Function URL`
 
-![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/da4c3517-1e55-4502-b090-1329152815be)
+    ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/da4c3517-1e55-4502-b090-1329152815be)
 
 7. Make sure to select the `Auth type` as `NONE`
 
-![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/77f2f0eb-a056-458f-84bd-9364c4a11657)
+    ![image](https://github.com/JanithDisanayake/Web-API/assets/98578391/77f2f0eb-a056-458f-84bd-9364c4a11657)
 
 <div align="center">
 <br><br>
