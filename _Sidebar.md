@@ -1,8 +1,8 @@
 # Project Wiki
 
-## [Home]()
+## [Home](Home)
 - [Introduction](Home#introduction)
-- [Services & Tools](Home#services--tools)
+- [Services & Tools](Home#services-and-tools)
 
 ## [API](API)
 
