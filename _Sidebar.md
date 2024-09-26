@@ -12,4 +12,4 @@
 
 ## [Links and References](Links-and-References)
 
-## [Special Thanks](Special-Thanks
+## [Special Thanks](Special-Thanks)
