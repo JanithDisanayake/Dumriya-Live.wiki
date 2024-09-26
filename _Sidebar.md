@@ -1,7 +1,7 @@
 # Project Wiki
 
 ## [Home]()
-- [Introduction](Home)
+- [Introduction](Home#introduction)
 - [Services & Tools](Home#services--tools)
 
 ## [API](API)
