@@ -5,7 +5,14 @@
 ### API gateway 
 To handle the load before reach the lambda and provide protection to the each and every endpoint.
 
-### Lambda function Handing the 
+### Lambda function 
+* Handing all the api that user sends 
+* Uses **container image** to create the server 
+* The image can runs on both lambda as well as normal server (You can configure to run on EC2 instance when setting up environment variable)
+* **JavaScript** is the programming language
+* **Express JS** is the framework
+* Implements with *serverless-http* package that helps to run on lambda
+
 
 # About API
 
